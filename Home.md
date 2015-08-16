@@ -1,1 +1,2 @@
-Welcome to the bullytrolls-pmmp wiki!
+ bullytrolls-pmmpのwikiへようこそ！
+詳しくは解説を見ましょう！
